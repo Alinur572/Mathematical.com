@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Math Match Pro - Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onclick="startMusic()">
+
+    <div class="game-screen">
+        <div class="top-bar">
+            <div class="timer" id="timer">0:00</div>
+            <button class="top-btn fs-btn" onclick="toggleFS()">⛶ Fullscreen</button>
+            <button class="top-btn" onclick="checkAll()">Жіберу</button>
+        </div>
+
+        <div id="q-area"></div>
+        <div id="a-area"></div>
+    </div>
+
+    <div id="result-modal">
+        <div class="modal-content">
+            <h2>Ойын аяқталды!</h2>
+            <p id="result-text"></p>
+            <p id="percent-text"></p>
+            <button class="retry-btn" onclick="restartGame()">Жаңа ойын</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
